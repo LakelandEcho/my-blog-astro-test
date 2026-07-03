@@ -1,0 +1,21 @@
+---
+// “---” 之间的代码在服务器构建时运行（用于准备数据）
+const siteTitle = "我的博客";
+const author = "lakelandecho";
+---
+
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{siteTitle}</title>
+  </head>
+  <body>
+    <h1>👋 你好，我是 {author}</h1>
+    <p>这是我的个人博客，正在用 Astro 构建中。</p>
+    <p>I'm learning Astro, a modern static site generator that allows me to build fast and optimized websites with ease. This blog is a place where I share my thoughts, experiences, and projects related to web development and technology.</p>
+    <p>I do wondered what will happen</p>
+    <a href="/blog">📝 查看所有文章</a>
+    <a href="/about"> this is the page of "about"</a>
+  </body>
+</html>
